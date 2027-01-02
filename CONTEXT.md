@@ -39,11 +39,18 @@ The December 22 plans in `~/Downloads/` are “Teder Zero-to-First-Paid-Order Op
 
 [EIA on Red Sea diversions](https://www.eia.gov/todayinenergy/detail.php?id=62224) and the [European Commission on alternative gas routes and storage](https://energy.ec.europa.eu/news/commission-and-member-states-confirm-no-gas-supply-concerns-new-year-2025-01-02_en) establish disruption and substitution mechanisms. They also show that incumbents can adapt. No evidence yet establishes Teder’s incremental access or fee tolerance. If the founder’s $100M ambition means annual gross commissions, 2% requires $5B of fee-bearing volume before costs.
 
-## Next actions
+## First investigation and next actions
 
-1. **Proposed first test.** Before outreach, walk one real product path through the existing app and resolve any blocker to recording a legitimate quote. Seek a fleet procurement lead with a missed bunker window or an industrial fuel buyer with an uncovered delivery. Select by access to a real decision-maker. Other outreach candidates include physical PPAs, battery tolling and industrial gas/biomethane.
-2. Obtain authority for one live requirement. Record what the incumbent can deliver, by when, at what cost and on what credit. Seek an independent route. Confirm source, rights, transport, receiving slot, timing, credit, quote expiry and all-in cost including Teder’s fee. Ask the named payer to accept terms before introductions. Measure hours and direct costs including failed cases.
-3. Distinguish outreach readiness, a usable incremental offer, accepted delivery with fee collected, paid repeat and transfer to a second buyer. If the incumbent matches the offer or no one will pay, reassess that route. Build multi-supplier allocation only if real missed orders require it.
+The founder reports no income, energy contacts or sector experience. Start with a question answerable through free public sources and individual correspondence. The founder’s “seek, grasp, unionize, and culminate” means locating demand, understanding the failure, aligning conditional commitments and completing a paid transaction.
+
+**Proposed learning case, Moerdijk ↔ Immingham.** If a ship misses its usual refuelling window, could it obtain compatible marine gas oil at another scheduled call without a detour? The buyer moves between markets. An alternative purchase could avoid transporting fuel across borders. The December research identified public leads only. No outreach, specific vessel requirement, missed delivery, appointment, offer or commercial relationship was established.
+
+1. **Seek.** Before outreach, walk the existing quote flow. [A2B-online’s services](https://a2b-online.com/services/container-services/) identify the ports and terminal partners. Ask [Shipmanagement](https://a2b-online.com/contact/) who buys fuel and what happened the last time a window changed. Ask for the incumbent’s response, remaining gap, deadline, cost and who could approve a replacement. If the broker already solves this reliably, change cases.
+2. **Grasp.** Ask [CCT Moerdijk planning](https://www.cctmoerdijk.com/team/) and the relevant UK terminal whether bunkering is permitted alongside cargo operations and who approves it. [Maritime Bunkering](https://maritimebunkering.co.uk/locations/port-of-immingham/) advertises Immingham barge delivery. [VT Group](https://vtgroup.nl/services/) is a Dutch transport lead. Ask about minimum volume, notice, onboarding and credit without implying an order. Reconfirm contacts before use.
+3. **Unionize.** With written buyer authority, check fuel grade, quantity, vessel schedule and safe reach confirmed by the operator, berth, permissions, available stock, transport, credit and quote expiry. Check that the alternative survives the original failure. Compare total delivered costs including delay and Teder’s disclosed fee. Obtain payer agreement before introductions.
+4. **Culminate.** Distinguish a usable incremental offer, accepted delivery with fee collected, paid repeat and transfer to another buyer. Count effort and failed cases. Reassess if no one will pay. Build linked awards only if real missed orders require them.
+
+This investigation leaves global scope open. An industrial fuel buyer with an uncovered delivery can take priority if access is stronger. Other candidates include physical PPAs, battery tolling and industrial gas/biomethane.
 
 ## Reference index
 
